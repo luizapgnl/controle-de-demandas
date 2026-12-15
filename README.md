@@ -44,9 +44,9 @@ flowchart TD
 
 ## Telas
 
-![Lista e detalhes das demandas](imagens/app-lista.png)
-![Cadastro de uma demanda](imagens/app-cadastro.png)
-![Painel de indicadores](imagens/painel.png)
+![Lista e detalhes das demandas](imagens/app-lista.png.png)
+![Cadastro de uma demanda](imagens/app-cadastro.png.png)
+![Painel de indicadores](imagens/painel.png.png)
 
 ## Limitações e próximos passos
 
